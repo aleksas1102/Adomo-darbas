@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Klaipėdos Baltijos gimnazijos mentorystė</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#EAF2FD;--surface:#FFFFFF;--ink:#0F2A52;--muted:#4A6285;--line:#CFDDF2;--sun:#2F6FE0;--sun-ink:#FFFFFF;--mint:#D9E8FC;--accent:#1F5FD0;--accent-ink:#FFFFFF;color-scheme:light;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:linear-gradient(180deg,#FFFFFF 0,#EAF2FD 560px,#EAF2FD 100%);color:var(--ink);font:400 1.05rem/1.6 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",Georgia,sans-serif;line-height:1.1;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 1.25rem}
+header{display:flex;justify-content:space-between;align-items:center;padding:1.2rem 0}
+.logo{font:800 1.5rem "Bricolage Grotesque",sans-serif;text-decoration:none}
+nav a{margin-left:1.25rem;text-decoration:none;font-weight:500;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+.hero{padding:3rem 0 4rem;display:grid;gap:2.5rem;grid-template-columns:1.2fr 1fr;align-items:center}
+.hero h1{font-size:clamp(2.4rem,6vw,4.4rem);font-weight:800;letter-spacing:-.02em}
+.hero p{font-size:1.2rem;color:var(--muted);max-width:34ch;margin:1.2rem 0 1.8rem}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);font:600 1rem Figtree,sans-serif;padding:.85rem 1.5rem;border-radius:999px;border:0;text-decoration:none;cursor:pointer}
+.btn:hover{filter:brightness(1.12)}
+.pair{position:relative;height:300px}
+.bubble{position:absolute;padding:1rem 1.2rem;border-radius:22px;max-width:78%;font-weight:500;box-shadow:0 6px 0 var(--line)}
+.b1{top:0;left:0;background:var(--surface);border-bottom-left-radius:4px}
+.b2{top:38%;right:0;background:var(--sun);color:var(--sun-ink);border-bottom-right-radius:4px;box-shadow:0 6px 0 rgba(0,0,0,.15)}
+.b3{bottom:0;left:6%;background:var(--mint);border-bottom-left-radius:4px}
+.bubble small{display:block;font-weight:400;opacity:.75;margin-bottom:.2rem}
+section{padding:3.5rem 0}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:700;margin-bottom:.6rem}
+.lead{color:var(--muted);max-width:52ch;margin:0 0 2rem}
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(3,1fr);counter-reset:s;padding:0;list-style:none}
+.steps li{counter-increment:s;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:1.4rem}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--sun);color:var(--sun-ink);font:700 1.1rem "Bricolage Grotesque",sans-serif;margin-bottom:.8rem}
+.steps h3{font-size:1.25rem;margin-bottom:.3rem}
+.steps p{margin:0;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.chip{font:500 .95rem Figtree,sans-serif;padding:.5rem 1rem;border-radius:999px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:1.3rem;display:flex;flex-direction:column;gap:.5rem}
+.avatar{width:3.2rem;height:3.2rem;border-radius:50%;display:grid;place-items:center;font:700 1.2rem "Bricolage Grotesque",sans-serif;background:var(--mint);color:var(--ink)}
+.card h3{font-size:1.2rem}
+.card p{margin:0;color:var(--muted);font-size:.97rem}
+.tag{font-size:.85rem;font-weight:600;color:var(--ink);background:var(--bg);border-radius:8px;padding:.15rem .55rem;align-self:flex-start}
+.card button{background:none;border:0;padding:0;color:var(--ink);font:600 .95rem Figtree,sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.acts{margin-top:auto;padding-top:.4rem;display:flex;flex-wrap:wrap;gap:.4rem 1.1rem}
+.formbox{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:clamp(1.4rem,4vw,2.5rem);display:grid;gap:2rem;grid-template-columns:1fr 1.1fr}
+form{display:grid;gap:1rem}
+label{display:grid;gap:.3rem;font-weight:600;font-size:.95rem}
+input,select,textarea{font:400 1rem Figtree,sans-serif;padding:.7rem .85rem;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+textarea{min-height:90px;resize:vertical}
+#ok{display:none;background:var(--mint);color:var(--ink);padding:1rem 1.2rem;border-radius:14px;font-weight:500}
+footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--muted);font-size:.95rem}
+
+/* Laisvų laikų kalendorius */
+.kal-title{font-size:clamp(1.4rem,3vw,1.9rem);margin:2.8rem 0 .4rem}
+.kal-lead{color:var(--muted);margin:0 0 1.2rem;max-width:56ch}
+#mpill{margin-bottom:1rem;min-height:0}
+.kal{display:grid;gap:1.2rem;grid-template-columns:1fr 1fr;align-items:start}
+.kal-box{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:1.2rem}
+.kal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:.8rem;font:700 1.1rem "Bricolage Grotesque",sans-serif}
+.kal-head button{width:2.3rem;height:2.3rem;border-radius:50%;border:0;background:var(--mint);color:var(--ink);font-size:1.2rem;cursor:pointer}
+.kal-head button:disabled{opacity:.35;cursor:default}
+.dgrid{display:grid;grid-template-columns:repeat(7,1fr);gap:.25rem;text-align:center}
+.dn{font-size:.8rem;color:var(--muted)}
+.dd{aspect-ratio:1;border:0;border-radius:10px;background:none;color:var(--muted);font:500 .95rem Figtree,sans-serif;opacity:.55}
+.dd.free{background:var(--mint);color:var(--ink);font-weight:600;opacity:1;cursor:pointer}
+.dd.sel{background:var(--accent);color:var(--accent-ink)}
+.dd.today{outline:2px solid var(--sun)}
+.legend{font-size:.85rem;color:var(--muted);margin:.8rem 0 0}
+.slots h4{font:700 1.15rem "Bricolage Grotesque",sans-serif;margin:0 0 .8rem}
+.slot-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.slot-list li{display:flex;align-items:center;gap:.9rem;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:.7rem .9rem}
+.time{background:var(--mint);border-radius:10px;padding:.4rem .6rem;font-weight:700;min-width:4.2rem;text-align:center}
+.who{flex:1;line-height:1.3}.who small{color:var(--muted);font-size:.88rem}
+.slot-list .btn{padding:.5rem 1rem;font-size:.9rem}
+.empty{color:var(--muted);background:var(--surface);border:1px dashed var(--line);border-radius:14px;padding:1rem}
+@media(max-width:760px){.hero,.formbox,.steps,.kal{grid-template-columns:1fr}.pair{height:260px}nav a:not(:last-child){display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="logo" href="#" style="display:flex;align-items:center;gap:.65rem;font-size:1.05rem;line-height:1.15"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" style="fill:var(--accent)"/><path d="M8 20c4-4 8-4 12 0s8 4 12 0M8 28c4-4 8-4 12 0s8 4 12 0" fill="none" stroke-width="3" stroke-linecap="round" style="stroke:var(--sun)"/></svg><span>Klaipėdos Baltijos<br>gimnazija</span></a>
+  <nav><a href="#apie">Apie mus</a><a href="#kaip">Kaip veikia</a><a href="#mentoriai">Mentoriai</a><a href="#registracija">Registracija</a></nav>
+</header>
+
+<main>
+<div class="hero">
+  <div>
+    <h1>Mokykis ne vienas.</h1>
+    <p>Klaipėdos Baltijos gimnazijos 9–12 klasių mentorystė: vyresni mokiniai ir mokytojai padeda su pamokomis, egzaminais ir pasirinkimais ateičiai.</p>
+    <a class="btn" href="#registracija">Rasti mentorių</a>
+  </div>
+  <div class="pair" aria-hidden="true">
+    <div class="bubble b1"><small>Tu</small>Niekaip nesuprantu išvestinių…</div>
+    <div class="bubble b2"><small>Mentorė Gabija</small>Pradėkime nuo grafiko. Penktadienį 17:00?</div>
+    <div class="bubble b3"><small>Tu</small>Gerai, jau lauksiu!</div>
+  </div>
+</div>
+
+<section id="apie">
+  <h2>Apie mus</h2>
+  <p class="lead">Šalia yra Klaipėdos Baltijos gimnazijos mentorystės programa 9–12 klasių mokiniams. Vyresni mokiniai ir mokytojai padeda tiems, kam reikia pagalbos mokantis ar planuojant ateitį.</p>
+  <div class="grid">
+    <article class="card"><h3>Mokiniai mokiniams</h3><p>Mentoriai yra 11–12 klasių mokiniai, kurie neseniai patys išmoko tai, ko dabar mokaisi tu.</p></article>
+    <article class="card"><h3>Nemokamai</h3><p>Mentoriai savanoriauja, todėl dalyvauti nieko nekainuoja.</p></article>
+    <article class="card"><h3>Kartą per savaitę</h3><p>Susitikimai vyksta pagal abiejų tvarkaraštį: gimnazijoje arba nuotoliu.</p></article>
+  </div>
+</section>
+
+<section id="kaip">
+  <h2>Kaip tai veikia</h2>
+  <p class="lead">Nuo registracijos iki pirmo pokalbio paprastai praeina kelios dienos.</p>
+  <ol class="steps">
+    <li><h3>Užpildyk anketą</h3><p>Pasakyk, kokio dalyko ar temos reikia pagalbos ir kada tau patogu.</p></li>
+    <li><h3>Gauk mentorių</h3><p>Parenkame žmogų pagal dalyką, klasę ir laiką. Gali pasirinkti ir pats.</p></li>
+    <li><h3>Susitikite</h3><p>Kartą per savaitę, gyvai arba nuotoliu. Kartu išsikeliate aiškų tikslą.</p></li>
+  </ol>
+</section>
+
+<section id="mentoriai">
+  <h2>Susipažink su mentoriais</h2>
+  <p class="lead">Pavyzdiniai profiliai. Pasirink dalyką, kad matytum, kas gali padėti ir kada.</p>
+  <div class="chips" id="chips" role="group" aria-label="Filtruoti pagal dalyką"></div>
+  <div class="grid" id="grid"></div>
+
+  <h3 class="kal-title" id="kalendorius">Laisvi mentorių laikai</h3>
+  <p class="kal-lead">Kalendorius rodo tik tuos laikus, kurie atitinka pasirinktą dalyką. Pasirink dieną ir rezervuok susitikimą.</p>
+  <div id="mpill"></div>
+  <div class="kal">
+    <div class="kal-box">
+      <div class="kal-head"><button type="button" id="kprev" aria-label="Ankstesnis mėnuo">‹</button><span id="kmt"></span><button type="button" id="knext" aria-label="Kitas mėnuo">›</button></div>
+      <div class="dgrid" id="kg"></div>
+      <p class="legend">Šviesiai mėlynos dienos turi laisvų laikų.</p>
+    </div>
+    <div class="slots"><h4 id="kh"></h4><ul class="slot-list" id="kl"></ul></div>
+  </div>
+</section>
+
+<section id="registracija">
+  <div class="formbox">
+    <div>
+      <h2>Pradėkime nuo anketos</h2>
+      <p class="lead">Atsakysime per 3 darbo dienas. Paslauga nemokama.</p>
+    </div>
+    <form id="form">
+      <label>Vardas<input name="v" required autocomplete="given-name"></label>
+      <label>Klasė
+        <select name="k" required><option value="">Pasirink</option><option>9 klasė</option><option>10 klasė</option><option>11 klasė</option><option>12 klasė</option></select>
+      </label>
+      <label>Dalykas
+        <select name="d" id="subj" required></select>
+      </label>
+      <label>Ko norėtum pasiekti?<textarea name="t" placeholder="Pvz. pasiruošti matematikos egzaminui"></textarea></label>
+      <button class="btn" type="submit">Siųsti anketą</button>
+      <div id="ok" role="status"></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>© 2026 Klaipėdos Baltijos gimnazija. Mentoriai savanoriauja, o profiliai šiame puslapyje yra pavyzdiniai.</footer>
+</div>
+
+<script>
+const M=[
+["Gabija K.","Matematika","12 klasė. Padeda su išvestinėmis ir egzaminų užduotimis."],
+["Tomas R.","Fizika","12 klasė. Paaiškina sudėtingus dalykus per bandymus."],
+["Ieva M.","Anglų k.","11 klasė. Kalbėjimo praktika ir rašinių taisymas."],
+["Mantas P.","Informatika","11 klasė. Moko pirmų programų ir padeda su olimpiadomis."],
+["Austėja L.","Biologija","12 klasė. Pagalba ruošiantis brandos egzaminui."],
+["Lukas D.","Karjera","Gimnazijos abiturientas. Padeda rinktis studijas ir rašyti motyvacinius."]
+];
+const subs=[...new Set(M.map(m=>m[1]))];
+const chips=document.getElementById('chips'),grid=document.getElementById('grid'),subj=document.getElementById('subj');
+let cur='Visi',mentor=null;
+
+/* Mentorių laisvi laikai: [savaitės diena (1=pr.), laikas]; kartojasi kas savaitę */
+const D=[
+[[1,"16:00"],[3,"16:00"],[5,"17:00"]],
+[[2,"15:30"],[4,"15:30"]],
+[[1,"14:30"],[3,"17:00"]],
+[[2,"16:00"],[5,"15:00"]],
+[[3,"15:00"],[4,"16:30"]],
+[[1,"17:00"],[4,"14:30"]]
+];
+const MN=["Sausis","Vasaris","Kovas","Balandis","Gegužė","Birželis","Liepa","Rugpjūtis","Rugsėjis","Spalis","Lapkritis","Gruodis"];
+const MG=["sausio","vasario","kovo","balandžio","gegužės","birželio","liepos","rugpjūčio","rugsėjo","spalio","lapkričio","gruodžio"];
+const today=new Date();today.setHours(0,0,0,0);
+const key=d=>d.getFullYear()+'-'+d.getMonth()+'-'+d.getDate();
+const SL=[];
+for(let i=0;i<120;i++){
+  const d=new Date(today);d.setDate(d.getDate()+i);
+  D.forEach((a,mi)=>a.forEach(([w,t])=>{if(w===d.getDay())SL.push({mi,d,t})}));
+}
+let view=new Date(today.getFullYear(),today.getMonth(),1),sel=null;
+const kg=document.getElementById('kg'),kl=document.getElementById('kl');
+
+const fSlots=()=>SL.filter(s=>(cur==='Visi'||M[s.mi][1]===cur)&&(mentor===null||s.mi===mentor));
+
+function drawCal(){
+  const all=fSlots(),free=new Set(all.map(s=>key(s.d)));
+  if(!sel||!free.has(sel)){
+    const nx=all.find(s=>s.d.getFullYear()===view.getFullYear()&&s.d.getMonth()===view.getMonth());
+    sel=nx?key(nx.d):null;
+  }
+  document.getElementById('kmt').textContent=MN[view.getMonth()]+' '+view.getFullYear();
+  document.getElementById('kprev').disabled=view<=new Date(today.getFullYear(),today.getMonth(),1);
+  const last=SL.length?SL[SL.length-1].d:today;
+  document.getElementById('knext').disabled=view>=new Date(last.getFullYear(),last.getMonth(),1);
+  let h=['P','A','T','K','Pn','Š','S'].map(x=>`<div class="dn">${x}</div>`).join('');
+  const first=(view.getDay()+6)%7,n=new Date(view.getFullYear(),view.getMonth()+1,0).getDate();
+  for(let i=0;i<first;i++)h+='<div></div>';
+  for(let d=1;d<=n;d++){
+    const dt=new Date(view.getFullYear(),view.getMonth(),d),k=key(dt),f=free.has(k);
+    h+=`<button type="button" class="dd${f?' free':''}${sel===k?' sel':''}${k===key(today)?' today':''}" data-k="${k}"${f?'':' disabled'}>${d}</button>`;
+  }
+  kg.innerHTML=h;
+  kg.querySelectorAll('.free').forEach(b=>b.onclick=()=>{sel=b.dataset.k;drawCal()});
+  const list=all.filter(s=>key(s.d)===sel).sort((a,b)=>a.t.localeCompare(b.t));
+  document.getElementById('kh').textContent=list.length?`${list[0].d.getDate()} ${MG[list[0].d.getMonth()]} – laisvi mentoriai`:'Laisvų laikų nerasta';
+  kl.innerHTML='';
+  if(!list.length){kl.innerHTML='<li class="empty">Šiam mėnesiui pagal pasirinktus filtrus laisvų laikų nėra. Pabandyk kitą mėnesį arba dalyką.</li>';return;}
+  list.forEach(s=>{
+    const li=document.createElement('li');
+    li.innerHTML=`<div class="time">${s.t}</div><div class="who"><strong>${M[s.mi][0]}</strong><br><small>${M[s.mi][1]}</small></div><button type="button" class="btn">Rezervuoti</button>`;
+    li.querySelector('button').onclick=()=>{
+      subj.value=M[s.mi][1];
+      document.querySelector('textarea[name=t]').value=`Noriu susitikti su mentoriumi ${M[s.mi][0]} ${s.d.getDate()} ${MG[s.d.getMonth()]}, ${s.t}.`;
+      document.getElementById('registracija').scrollIntoView();
+    };
+    kl.appendChild(li);
+  });
+}
+document.getElementById('kprev').onclick=()=>{view=new Date(view.getFullYear(),view.getMonth()-1,1);sel=null;drawCal()};
+document.getElementById('knext').onclick=()=>{view=new Date(view.getFullYear(),view.getMonth()+1,1);sel=null;drawCal()};
+
+function draw(){
+  chips.innerHTML='';
+  ['Visi',...subs].forEach(s=>{
+    const b=document.createElement('button');b.className='chip';b.textContent=s;
+    b.setAttribute('aria-pressed',s===cur);
+    b.onclick=()=>{cur=s;mentor=null;sel=null;draw()};chips.appendChild(b);
+  });
+  grid.innerHTML='';
+  M.forEach((m,i)=>{
+    if(!(cur==='Visi'||m[1]===cur))return;
+    const c=document.createElement('article');c.className='card';
+    c.innerHTML=`<div class="avatar">${m[0][0]}</div><h3>${m[0]}</h3><span class="tag">${m[1]}</span><p>${m[2]}</p><div class="acts"><button type="button" class="b-times">Laisvi laikai</button><button type="button" class="b-pick">Noriu šio mentoriaus</button></div>`;
+    c.querySelector('.b-pick').onclick=()=>{subj.value=m[1];document.getElementById('registracija').scrollIntoView()};
+    c.querySelector('.b-times').onclick=()=>{mentor=i;sel=null;draw();document.getElementById('kalendorius').scrollIntoView()};
+    grid.appendChild(c);
+  });
+  const p=document.getElementById('mpill');p.innerHTML='';
+  if(mentor!==null){
+    const b=document.createElement('button');b.type='button';b.className='chip';b.setAttribute('aria-pressed','true');
+    b.textContent=`Mentorius: ${M[mentor][0]}  ✕`;
+    b.onclick=()=>{mentor=null;sel=null;draw()};p.appendChild(b);
+  }
+  drawCal();
+}
+subj.innerHTML='<option value="">Pasirink</option>'+subs.map(s=>`<option>${s}</option>`).join('');
+draw();
+document.getElementById('form').onsubmit=e=>{
+  e.preventDefault();
+  const n=e.target.v.value.trim();
+  const ok=document.getElementById('ok');
+  ok.style.display='block';
+  ok.textContent=`Ačiū, ${n}! Anketą gavome. Netrukus parinksime mentorių.`;
+  e.target.reset();
+};
+</script>
+</body>
+</html>
